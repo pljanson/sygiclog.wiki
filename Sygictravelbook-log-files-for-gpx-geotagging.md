@@ -9,6 +9,7 @@ Don't forget to switch the option _Battery Management / Run in background_ **ON*
 
 **Timestamp warning**  
 As it looks right now, Sygic stores the phone time in the log file, not the time as send by the GPS system. I've noticed this when comparing the track with the photo's shot with the Sony DSC-HX200V with build in GPS. I've already noticed that my phone was 3 minutes late, and that was also the difference once I found the track location of the photo with GeoSetter the great photo tagging tool.
+![Sygic on Andoird](http://88.159.81.118/PLJ/sygiclog/sygic-android.png)
 
 **Note to Sygic**  
 Hopefully this program will become meaningless sometime:)  
@@ -26,8 +27,9 @@ So lets hope they read my webpage:)
 Although these KML files import nicely in GeoSetter which I use for geotagging, without timestamps they are useless. I wrote this program for geotagging, so I still need it. And as long as I need it I'll try to maintain it.
 
 **Geotagging for the holidays**  
-I've changed from using a Global Sat DG-100 GPS Data Logger (used from 2007-2011) to using Sygic with travelbook during our holiday travel in the car. And now I use a Sony DSC-HX200V with build in GPS for photos outside the car. I try to take a picture every rest stop for easy referencing our routes later. I've always used GeoSetter for tagging the photos, since it is the easiest to use in my work flow. I use XnView for managing my photos in directories, I don't like tools with build in databases. (Now I'm struggling with the missing time zones information). Recently I've bought a Nikon D5300 (with build in GPS).
-[GlobalSat DG-100] [Sony HX200V]
+I've changed from using a Global Sat DG-100 GPS Data Logger (used from 2007-2011) to using Sygic with travelbook during our holiday travel in the car. And now I use a Sony DSC-HX200V with build in GPS for photos outside the car. I try to take a picture every rest stop for easy referencing our routes later. I've always used GeoSetter for tagging the photos, since it is the easiest to use in my work flow. I use XnView for managing my photos in directories, I don't like tools with build in databases. (Now I'm struggling with the missing time zones information). Recently I've bought a Nikon D5300 (with build in GPS).  
+![GlobalSat DG-100](http://88.159.81.118/PLJ/sygiclog/gsat_dg100.jpg)
+![Sony HX200V](http://88.159.81.118/PLJ/sygiclog/Sony-hx200v.jpg)  
 
 **GPX Time Zone**  
 GPX files are by specification having all times in UTC. While the travelbook log file, as I created, has local time. Therefore I've made a Time Zone Correction option, which will make the files correct for geotagging.
