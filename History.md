@@ -1,4 +1,4 @@
-# History
+
 2014-01-25 version 1.5.0rc, supporting till latest version travelbook log files (version5), now on github  
 2012-08-08 version 1.4.0:  
 *     works with the Android version 12.1.0 log files (version 4)
