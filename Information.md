@@ -1,4 +1,4 @@
-# Information
+
 Here a little program that transforms sygic travelbook log files into GPX files.  
 It is a .NET 4.0 commandline program.  
 
