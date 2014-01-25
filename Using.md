@@ -31,14 +31,14 @@
 `Sygiclog v1.4.0`  
 `The sygic travelbook log file 2 gpx convertor.`  
 `Usage: sygiclog.exe [log_file|all] [xml] [validate] [gpxext] [wait] [log]`  
-`         [log_file] the log file`  
-`         [all]      for all log files in this directory`  
-`         [tzcSHH:MM]   timezone correction. S Sign, H Hours, M Minutes`  
-`         [xml]      the gpx file will get the .gpx.xml extension`  
-`         [validate] validate the output file`  
-`         [gpxext]   use GPX extensions for additional data`  
-`         [wait]     wait for use input before closing console`  
-`         [log]      create a txt logfile`  
+* `         [log_file] the log file`  
+* `         [all]      for all log files in this directory`  
+* `         [tzcSHH:MM]   timezone correction. S Sign, H Hours, M Minutes`  
+* `         [xml]      the gpx file will get the .gpx.xml extension`  
+* `         [validate] validate the output file`  
+* `         [gpxext]   use GPX extensions for additional data`  
+* `         [wait]     wait for use input before closing console`  
+* `         [log]      create a txt logfile`  
 `Please provide a inputfile or "all" as the first argument.`  
 
 `Example:`  
