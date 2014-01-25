@@ -12,10 +12,9 @@ As it looks right now, Sygic stores the phone time in the log file, not the time
 
 **Note to Sygic**  
 Hopefully this program will become meaningless sometime:)  
-Sygic generates KML files now in the travelbook directory (Android version 12.1.0). THANKS Sygic!  
+Sygic started saving KML files now in the travelbook directory (Android version 12.1.0). THANKS Sygic!  
 But I really need time stamps, which are not in the KML Sygic generated files:(  
-They need to change the 
-&lt;coordinates&gt; list of :  
+They need to change the &lt;coordinates&gt; list of :  
 5.512920,51.444000,102  
 5.512930,51.444008,99  
 To KML 2.2 extensions using:  
@@ -24,7 +23,7 @@ To KML 2.2 extensions using:
 &lt;gx:coord&gt;-122.207881 37.371915 156.000000&lt;/gx:coord&gt;  
 
 So lets hope they read my webpage:)
-Although these KML files import nicely in GeoSetter which I use for geotagging, without timestamps they are useless. I wrote this program for geotagging, so I still need it.
+Although these KML files import nicely in GeoSetter which I use for geotagging, without timestamps they are useless. I wrote this program for geotagging, so I still need it. And as long as I need it I'll try to maintain it.
 
 **Geotagging for the holidays**  
 I've changed from using a Global Sat DG-100 GPS Data Logger (used from 2007-2011) to using Sygic with travelbook during our holiday travel in the car. And now I use a Sony DSC-HX200V with build in GPS for photos outside the car. I try to take a picture every rest stop for easy referencing our routes later. I've always used GeoSetter for tagging the photos, since it is the easiest to use in my work flow. I use XnView for managing my photos in directories, I don't like tools with build in databases. (Now I'm struggling with the missing time zones information). Recently I've bought a Nikon D5300 (with build in GPS).
