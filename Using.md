@@ -1,5 +1,3 @@
-# Using
-
 ## Running on a single log file:
 
 `E:\Temp>sygiclog.exe 120413_074738.log tzc-2 wait`  
