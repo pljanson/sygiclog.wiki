@@ -29,7 +29,7 @@ Although these KML files import nicely in GeoSetter which I use for geotagging, 
 **Geotagging for the holidays**  
 I've changed from using a Global Sat DG-100 GPS Data Logger (used from 2007-2011) to using Sygic with travelbook during our holiday travel in the car. And now I use a Sony DSC-HX200V with build in GPS for photos outside the car. I try to take a picture every rest stop for easy referencing our routes later. I've always used GeoSetter for tagging the photos, since it is the easiest to use in my work flow. I use XnView for managing my photos in directories, I don't like tools with build in databases. (Now I'm struggling with the missing time zones information). Recently I've bought a Nikon D5300 (with build in GPS).  
 ![GlobalSat DG-100](http://88.159.81.118/PLJ/sygiclog/gsat_dg100.jpg)
-![Sony HX200V](http://88.159.81.118/PLJ/sygiclog/Sony-hx200v.jpg)  
+![Sony HX200V](http://88.159.81.118/PLJ/sygiclog/Sony-hx200v-sm.jpg)  
 
 **GPX Time Zone**  
 GPX files are by specification having all times in UTC. While the travelbook log file, as I created, has local time. Therefore I've made a Time Zone Correction option, which will make the files correct for geotagging.
