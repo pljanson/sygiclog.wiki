@@ -7,7 +7,7 @@
 *     parse all log files in a directory
 *     allow correction of the GPX time stamp for Timzone offset
 
-2012-07-13 version 1.3.2: develop version, fix version nr:) and refactor code, Moved to sharpdevelop to get unittests.  
+2012-07-13 version 1.3.2: develop version, fix version nr:) and refactor code, Moved to **sharpdevelop** to get unittests.  
 2012-06-25 version 1.3: fixed negative longitude handling and stop criteria (from a iphone file)(Thanks Petra for the input).  
 2012-05-23 version 1.2: improved error handling  
 2012-05-22 version 1.1: testversion fixed (improved) file begin- and end-handling  
