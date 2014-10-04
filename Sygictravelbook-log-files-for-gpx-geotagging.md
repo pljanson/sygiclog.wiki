@@ -1,5 +1,5 @@
 **Latest version**
-The new 1.5.0rc3 is now out and should have fixed all known things, and will be used by me to create my holiday gpx tracks for geotagging. If that works I will declare this a finished 1.5.0.
+The new 1.5.0rc3 is now out and should have fixed all known things, and will be used by me to create my holiday gpx tracks for geotagging made with a Samsung Note 3, Android 4.4 and Sygic 14.*. If that works I will declare this a finished 1.5.0.
 
 Since 1.5.0 beta it is on github [sygiclog](https://github.com/pljanson/sygiclog). See the release for the 1.5.0.beta binary. This version should support logfiles of Sygic v12 & v13 (log file version 2, 3, 4 & 5). It worked on the logs taken during my summer holiday 2013, from both my Android SGS2 and N7. I even validated log files created with the latest Sygic update on Android (last Christmas 2013).
 
