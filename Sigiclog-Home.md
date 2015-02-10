@@ -11,7 +11,7 @@ This program is written in C# using sharpdevelop and nunit.
 
 When finished version 1.5.0, I'll try to move to Qt to create an android version that can be used on the phone directly.
 
-See the [original webpage (http://www.p-l-j.org/sygiclog/)](http://p-l-j.org/sygiclog/) for more information for now until I moved it into this wiki. The source code will by on github from now on.
+See the [original webpage (http://www.p-l-j.org/sygiclog/)](http://www.p-l-j.org/sygiclog/) for more information for now until I moved it into this wiki. The source code will by on github from now on.
 
 Gr Paul
 
