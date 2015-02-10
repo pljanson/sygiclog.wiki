@@ -1,5 +1,6 @@
-2014-10-4 version 1.5.0rc3 with enabled tzc and added PX validation & GPXext testcases
-2014-10-1 version 1.5.0rc2 with fixed time, temp disabled TZC
+2015-01-12 version 1.5.0 final also processes the Sygic 14.7.4 log files correctly
+2014-10-04 version 1.5.0rc3 with enabled tzc and added PX validation & GPXext testcases
+2014-10-01 version 1.5.0rc2 with fixed time, temp disabled TZC
 2014-01-25 version 1.5.0rc, supporting till latest version travelbook log files (version5), code cleaned and wiki filled with old website information
 2014-01-15 version 1.5.0beta, now moved to **github**  
 2012-08-08 version 1.4.0:  
